@@ -41,7 +41,7 @@ cedar-agent-custom/
 
 ```bash
 # Clone this repository
-git clone https://github.com/YOUR-ORG/cedar-agent-custom.git
+git clone git@github.com:kapilmpradhan/Cedar-agent.git
 cd cedar-custom
 
 # Build Docker image
