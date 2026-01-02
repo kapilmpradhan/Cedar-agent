@@ -8,13 +8,6 @@ This service provides policy-based access control (PBAC) for our application usi
 
 ## Architecture
 
-```
-┌─────────────────┐      ┌──────────────────┐      ┌─────────────────┐
-│  GraphQL API    │─────▶│  Cedar Agent     │─────▶│  Cedar Policie │
-│  (Node.js)      │ HTTP │  (Rust)          │ Read │  (.cedar files) │
-└─────────────────┘      └──────────────────┘      └─────────────────┘
-```
-
 - **Input**: Authorization request (principal, action, resource, entities)
 - **Processing**: Evaluates against Cedar policies
 - **Output**: Decision (Allow/Deny) with diagnostic information
